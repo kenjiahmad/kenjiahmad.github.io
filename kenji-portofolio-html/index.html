@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenji Ahmad Darelly — AI, Data & Software Portfolio</title>
+  <meta name="description" content="Portfolio of Kenji Ahmad Darelly — Mechatronics & AI student building machine learning pipelines, data tools, and software applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Top Navigation -->
+    <header class="topnav">
+      <a href="#" class="brand">Kenji Ahmad</a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="gh-pill" href="https://github.com/kenjiahmad" target="_blank" rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="avail-badge">
+          <span class="dot"></span>Open to remote &amp; international internships
+        </div>
+        <h1 class="hero-title">Hey, I'm Kenji.<br />I build data &amp; AI systems.</h1>
+        <p class="hero-sub">
+          Mechatronics &amp; AI student at Universitas Pendidikan Indonesia focused on machine learning
+          pipelines, data cleaning tools, and practical software applications.
+        </p>
+        <div class="cta-row">
+          <a class="btn-dark" href="#projects">View Projects</a>
+          <a class="btn-light" href="assets/CV_KenjiAhmadDarelly_2026.pdf" download>Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-avatar">
+        <img src="assets/profile.jpg" alt="Kenji Ahmad Darelly" class="avatar-img" />
+      </div>
+    </section>
+
+    <!-- About, Experience & Contact (3 Columns) -->
+    <section id="about" class="bottom-grid">
+      <!-- Column 1: About -->
+      <div>
+        <h2 class="mini-title">About</h2>
+        <p class="mini-text">
+          Third-year Mechatronics and Artificial Intelligence student (GPA 3.77/4.00) with
+          hands-on experience in machine learning, data processing, and backend/database systems.
+        </p>
+        <p class="mini-text" style="margin-top: 0.75rem;">
+          Previously contributed to a warehouse integration system at PT Agung Logistics using
+          ASP.NET and SQL Server, including features for Gate Post 1 at Tanjung Priok Port.
+        </p>
+      </div>
+
+      <!-- Column 2: Experience & Education -->
+      <div>
+        <h2 class="mini-title">Experience &amp; Education</h2>
+        <div class="tl-item">
+          <div class="tl-role">Software Developer Intern</div>
+          <div class="tl-sub">PT Agung Logistics · Nov 2023 – Jun 2024</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-role">Secretary Staff (2 Terms)</div>
+          <div class="tl-sub">HIMATRONIKA-AI, UPI · 2025 – Present</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-role">B.Eng. Mechatronics &amp; AI</div>
+          <div class="tl-sub">Universitas Pendidikan Indonesia · 2024 – 2028</div>
+        </div>
+      </div>
+
+      <!-- Column 3: Contact -->
+      <div id="contact">
+        <h2 class="mini-title">Let's build something useful.</h2>
+        <p class="mini-text">
+          Bekasi, West Java, Indonesia<br />
+          +62 812-1017-7110
+        </p>
+        <div class="contact-actions">
+          <a class="btn-dark full-btn" href="mailto:darelly.kenjiahmad@gmail.com">Email Me</a>
+          <button class="btn-light full-btn" id="copyEmailBtn" type="button">Copy Email Address</button>
+          <a class="btn-light full-btn" href="https://linkedin.com/in/kenji-darelly" target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+     <!-- Featured Projects -->
+    <section id="projects" class="section">
+      <h2 class="sec-label">Featured projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="proj-card">
+          <div class="proj-banner">
+            <span class="proj-tag">Machine Learning · API</span>
+            <span class="proj-metric">25,350 rows · PR-AUC 0.6504 · 87.92% recall</span>
+          </div>
+          <h3 class="proj-title">Injection Molding Defect Prediction</h3>
+          <p class="proj-desc">
+            End-to-end defect prediction system using XGBoost, threshold optimization under a 20:1
+            cost ratio, FastAPI REST API, and Streamlit interface.
+          </p>
+          <div class="proj-tech">Python · XGBoost · FastAPI · Streamlit</div>
+          <div class="proj-links">
+            <a href="https://github.com/kenjiahmad/tugas_akhir_molding_KenjiYasmin" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="proj-card">
+          <div class="proj-banner">
+            <span class="proj-tag">Data App · Live</span>
+            <span class="proj-metric">CSV/XLSX cleaner · Charts · 1-click PDF report</span>
+          </div>
+          <h3 class="proj-title">Data Cleaning &amp; Summary Web App</h3>
+          <p class="proj-desc">
+            Modular stateless web app for deduplication, whitespace trimming, missing-value
+            imputation, text-case formatting, quality metrics, and PDF reporting.
+          </p>
+          <div class="proj-tech">Python · Streamlit · Pandas · FPDF2</div>
+          <div class="proj-links">
+            <a href="https://github.com/kenjiahmad/data-cleaning-web-app" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+            <a href="https://datacleaningwithsummary.streamlit.app" target="_blank" rel="noopener noreferrer" class="accent-link">
+              Live Demo ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="proj-card">
+          <div class="proj-banner">
+            <span class="proj-tag">Desktop Software</span>
+            <span class="proj-metric">Dual-role app · Mood, finance &amp; in-app chat</span>
+          </div>
+          <h3 class="proj-title">Self-Care &amp; Mental Health App</h3>
+          <p class="proj-desc">
+            Desktop management application for students and counselors featuring mood tracking,
+            journaling, to-do lists, personal finance tracking, and consultation chat.
+          </p>
+          <div class="proj-tech">VB.NET · SQLite</div>
+          <div class="proj-links">
+            <a href="https://github.com/kenjiahmad/SelfcareAppProject" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section cert-section">
+      <h2 class="sec-label">Certifications</h2>
+      <div class="cert-grid">
+        <a class="cert-card" href="https://cognitiveclass.ai/certificates/f818e102-e3a8-4177-bcc8-5937fe3ca619" target="_blank" rel="noopener noreferrer">
+          <div class="cert-name">Machine Learning Basics (Learning Path)</div>
+          <div class="cert-meta">IBM Skills Network · Dec 2026 ↗</div>
+        </a>
+        <a class="cert-card" href="https://courses.cognitiveclass.ai/certificates/bebc36b00a624931a0e5949b19567801" target="_blank" rel="noopener noreferrer">
+          <div class="cert-name">Data Analysis with Python (DA0101EN)</div>
+          <div class="cert-meta">IBM Cognitive Class · Dec 2026 ↗</div>
+        </a>
+        <a class="cert-card" href="https://courses.cognitiveclass.ai/certificates/ce1238daecd4405eab253e4e0154ea11" target="_blank" rel="noopener noreferrer">
+          <div class="cert-name">Classification Methods: Problems &amp; Solutions</div>
+          <div class="cert-meta">IBM Skills Network · Dec 2026 ↗</div>
+        </a>
+        <a class="cert-card" href="https://drive.google.com/file/d/1rjk64O7MOuz_m6Xly3Lz8bqyEi9kbMNm/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+          <div class="cert-name">Overview of AI</div>
+          <div class="cert-meta">Huawei ICT Academy · Nov 2026 ↗</div>
+        </a>
+      </div>
+    </section>
+
+     <!-- Tech Stack -->
+    <section class="section">
+      <h2 class="sec-label">Tech stack</h2>
+      <div class="stack-bar">
+        <span class="stack-item">Python</span>
+        <span class="stack-item">XGBoost</span>
+        <span class="stack-item">scikit-learn</span>
+        <span class="stack-item">Pandas</span>
+        <span class="stack-item">FastAPI</span>
+        <span class="stack-item">Streamlit</span>
+        <span class="stack-item">SQL / SQL Server</span>
+        <span class="stack-item">ASP.NET</span>
+        <span class="stack-item">VB.NET</span>
+        <span class="stack-item">Git &amp; GitHub</span>
+        <span class="stack-item">ESP32 &amp; MQTT</span>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>© 2026 Kenji Ahmad Darelly</span>
+    </footer>
+  </div>
+
+  <script>
+    const copyBtn = document.getElementById("copyEmailBtn");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("darelly.kenjiahmad@gmail.com");
+        copyBtn.textContent = "Copied: darelly.kenjiahmad@gmail.com";
+        setTimeout(() => {
+          copyBtn.textContent = "Copy Email Address";
+        }, 2500);
+      } catch {
+        window.location.href = "mailto:darelly.kenjiahmad@gmail.com";
+      }
+    });
+  </script>
+</body>
+</html>
